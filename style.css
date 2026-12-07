@@ -459,3 +459,17 @@ a { color: var(--navy); }
   .ticket { animation: none; transition: none; }
   .ticket:hover { transform: none; }
 }
+
+/* ===== ご要望フォーム ===== */
+.request { --rq-accent: var(--navy); --rq-line: var(--line); --rq-bg: #fff; margin: 40px 0 24px; padding: 20px; background: var(--rq-bg); border: 1px solid var(--rq-line); border-radius: 14px; }
+.request > h2:not(.sec-title) { margin: 0 0 8px; font-size: 1.15rem; color: var(--rq-accent); }
+.request p { margin: 0 0 12px; line-height: 1.7; }
+.request-box summary { display: inline-flex; align-items: center; gap: 6px; padding: 10px 20px; border-radius: 999px; background: var(--rq-accent); color: #fff; font-weight: 700; cursor: pointer; list-style: none; }
+.request-box summary::-webkit-details-marker { display: none; }
+.request-box summary::after { content: "▼"; font-size: .75em; }
+.request-box[open] summary::after { content: "▲"; }
+.request-box summary:focus-visible { outline: 3px solid var(--rq-line); outline-offset: 2px; }
+.request-frame { display: block; width: 100%; height: 900px; margin-top: 14px; border: 0; border-radius: 10px; background: #fff; }
+.request-alt { margin: 12px 0 0 !important; font-size: .85rem; }
+.request-alt a { color: var(--rq-accent); }
+@media (max-width: 560px) { .request { padding: 16px; } .request-frame { height: 1000px; } }
