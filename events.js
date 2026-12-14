@@ -70,8 +70,8 @@ const EVENTS = [
     parking: "",
     fee: "",
     summary: "2026年は4月11・12日に開催。航空機の展示が人気の大型イベント。",
-    sourceUrl: "https://www.kadena.af.mil/",
-    checkedAt: "2026-10-16"
+    sourceUrl: "https://www.kadena.af.mil/America-Fest",
+    checkedAt: "2026-12-14"
   },
   {
     id: "2027-whitebeach",
